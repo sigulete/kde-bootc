@@ -23,5 +23,6 @@
         "password" : [
             "Temp#SsaP"
         ]
-    }
+    },
+    "perMachine" : []
 }

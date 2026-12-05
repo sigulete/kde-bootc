@@ -297,6 +297,10 @@ At this point, you can change the passwords for `root` and `admin`:
 passwd root
 homectl passwd admin
 ```
+While logged in as root, you can also enroll a YubiKey with `systemd-homed` as an alternative means of authentication.
+```
+homectl update admin --fido2-device=auto
+```
 After completing these steps, you can log out from `root` and log in to `admin`. 
 
 If your computer has a fingerprint reader, setting it up is not possible from Plasma's user settings, as `systemd-homed` is not yet recognised by the desktop. However, you can manually enrol your fingerprint by running `fprintd-enroll` and placing your finger on the reader as you normally would. 
